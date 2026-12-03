@@ -13,8 +13,7 @@ Mesh, CORS de Koios, `aiken-lang/fuzz`, CI y sincronización del blueprint).
 
 ## Crear un proyecto
 
-Requisitos: Node 22 (`nvm use`), `git`, `rsync` y `bash`. (El repo todavía no
-está publicado en GitHub: por ahora se usa la copia local.)
+Requisitos: Node 22 (`nvm use`), `git`, `rsync` y `bash`.
 
 ```bash
 git clone https://github.com/walteru/cardano-starter
